@@ -1,3 +1,3 @@
 Welcome to the ironcub_software wiki! 
 
-Available documentation is organized into dedicated pages, please check the sidebar!
+Available documentation is organized into dedicated pages, please check the sidebar.
