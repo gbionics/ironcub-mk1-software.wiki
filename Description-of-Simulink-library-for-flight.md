@@ -1,0 +1,1 @@
+You can find the description of the `iRonCub v1` Simulink library, as long as some details about the way it is implemented, in the associated [README](https://github.com/ami-iit/ironcub_software/blob/porting_mk1_mk1_1/lib/simulink/README.md).
