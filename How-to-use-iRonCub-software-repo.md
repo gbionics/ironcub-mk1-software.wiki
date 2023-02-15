@@ -1,0 +1,1 @@
+See the main repository [README](https://github.com/ami-iit/ironcub_software/blob/porting_mk1_mk1_1/README.md#installation)
