@@ -1,0 +1,1 @@
+See the associated [README](https://github.com/ami-iit/ironcub_software/blob/porting_mk1_mk1_1/matlab-scripts/README.md).
