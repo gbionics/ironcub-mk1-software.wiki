@@ -1,1 +1,1 @@
-The entry point documentation for flight controllers is the associated [README](https://github.com/ami-iit/ironcub_software/blob/porting_mk1_mk1_1/flight-controllers-stable/README.md).
+The entry point documentation for flight controllers is the associated [README](https://github.com/ami-iit/ironcub_software/blob/main/flight-controllers-stable/README.md).
