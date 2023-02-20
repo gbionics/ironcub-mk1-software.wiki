@@ -1,1 +1,1 @@
-You can find the description of the `iRonCub Library v1` Simulink library, as long as some details about the way it is implemented, in the associated [README](https://github.com/ami-iit/ironcub_software/blob/master/lib/simulink/README.md).
+You can find the description of the `iRonCub Library v1` Simulink library, as long as some details about the way it is implemented, in the associated [README](https://github.com/ami-iit/ironcub_software/blob/main/lib/simulink/README.md).
