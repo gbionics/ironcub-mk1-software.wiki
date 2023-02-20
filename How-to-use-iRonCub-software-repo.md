@@ -1,1 +1,1 @@
-See the main repository [README](https://github.com/ami-iit/ironcub_software/blob/master/README.md#installation).
+See the main repository [README](https://github.com/ami-iit/ironcub_software/blob/main/README.md#installation).
