@@ -1,1 +1,1 @@
-You can find the description of `jets-plugin-v1`, as long as with some details about the way it is implemented, in the associated [README](https://github.com/ami-iit/ironcub_software/blob/porting_mk1_mk1_1/lib/gazebo/README.md).
+You can find the description of `jets-plugin-v1`, as long as with some details about the way it is implemented, in the associated [README](https://github.com/ami-iit/ironcub_software/blob/main/lib/gazebo/README.md).
